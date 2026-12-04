@@ -2,6 +2,9 @@
 
 [한국어 안내 (README.ko.md)](README.ko.md)
 
+[![Rust](https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white)](https://www.rust-lang.org/)
+[![License](https://img.shields.io/github/license/partrita/beekeeping-bevy.svg)](https://github.com/partrita/beekeeping-bevy/blob/main/LICENSE)
+
 > *"Leave your boring city job behind to return to your family home in Port Gijang and get back to your beekeeping roots in the Gijang Islands."*
 
 **HoneyBeaFather** is a cozy, laid-back apiculture simulation game built in **Rust** with the **Bevy Engine (0.15)**. Inspired by cozy biology and apiculture classics, it uniquely combines resource gathering, Mendelian & fantasy bee genetics, interactive minigames, butterfly conservation, and island exploration across the lush **Gijang archipelago**.

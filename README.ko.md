@@ -2,6 +2,9 @@
 
 [English Guide (README.md)](README.md)
 
+[![Rust](https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white)](https://www.rust-lang.org/)
+[![License](https://img.shields.io/github/license/partrita/beekeeping-bevy.svg)](https://github.com/partrita/beekeeping-bevy/blob/main/LICENSE)
+
 > *"답답한 도시 직장을 뒤로하고, 가족의 옛 고향인 기장항(Port Gijang)으로 돌아와 잃어버린 양봉의 뿌리를 되찾아보세요."*
 
 **HoneyBeaFather**는 **Rust**와 **Bevy 엔진 (0.15)**으로 개발된 아늑하고 평화로운 양봉 시뮬레이션 게임입니다. 다양한 생물학과 양봉의 즐거움을 게임으로 풀어내었으며, 자원 채취, 멘델 및 판타지 벌 유전학, 손맛 있는 미니게임, 나비 수집 및 섬 생태 복원 모험이 결합되어 있습니다.
